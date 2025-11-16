@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+  <!-- Score
+  Rules
+
+  You Picked
+  The House Picked
+
+  You Win
+  You Lose
+
+  Play Again -->
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    /* .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } */
+  </style>
+</head>
+<body>
+  <div class="header">
+    <nav class="nav">
+      <div class=" col-1 title">
+        <ul>
+          <li>Rock</li>
+          <li>Paper</li>
+          <li>Scissors</li>
+        </ul>
+      </div>
+      <div class="col-1">
+        <div class="score">
+          <h3>SCORE</h2>
+          <p id="matchscore">00</p>
+        </div>
+      </div>
+    </nav>
+    <div class="game-field">
+      <div class="col2">
+        <p class="titletext">YOU PICKED</p>
+        <img id="userimg" class="userimgclass " src="" crossOrigin="anonymous" alt="">
+      </div>
+      <div class="playagain">
+        <h1 id="playtext">YOU LOSE</h1>
+        <a href="./index.html"><p id="playagainbtn">PLAY AGAIN</p></a>
+      </div>
+      <div class="col2">
+        <p class="titletext">THE HOUSE PICKED</p>
+        <div class="botimgclass" >
+          <img id="botimg" class="botimgc " src="" alt="">
+        </div>
+      </div>
+    </div>
+    <p class="rules-btn" id="button">
+        RULES
+    </p>
+
+    <div class="rules-section displaynone rulesmargin">
+      <p class="pinsidesec">RULES</p>
+      <img src="./images/image-rules.svg" alt="">
+    </div>
+  </div>
+  <script src="javascript.js"></script>
+</body>
+<script>
+
+    if(window.sessionStorage.getItem("imgsrc")!==null){
+      document.getElementById("userimg").src="."+window.sessionStorage.getItem("imgsrc");
+      document.getElementById("userimg").className+=" "+window.sessionStorage.getItem("imgclass");
+    }
+</script>
+</html>

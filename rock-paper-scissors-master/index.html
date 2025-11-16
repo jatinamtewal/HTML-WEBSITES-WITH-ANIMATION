@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+  <!-- Score
+  Rules
+
+  You Picked
+  The House Picked
+
+  You Win
+  You Lose
+
+  Play Again -->
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    /* .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } */
+  </style>
+</head>
+<body>
+  <div class="header">
+    <nav class="nav">
+      <div class=" col-1 title">
+        <ul>
+          <li>Rock</li>
+          <li>Paper</li>
+          <li>Scissors</li>
+        </ul>
+      </div>
+      <div class="col-1">
+        <div class="score">
+          <h3>SCORE</h2>
+          <p id="matchscore">00</p>
+        </div>
+      </div>
+    </nav>
+    <div class="field-container">
+      <img class="bg-triangle-svg" src="./images/bg-triangle.svg" alt="">
+      <div class="field">
+        <a href="./game.html"><img id="id-rock" class="img img-rock img-rock-color" src="./images/icon-rock.svg" alt=""></a>
+        <a href="./game.html"><img id="id-scissor" class="img img-scissor img-scissors-color" src="./images/icon-scissors.svg" alt=""></a>
+        <a href="./game.html"><img id="id-paper" class="img img-paper img-paper-color" src="./images/icon-paper.svg" alt=""></a>
+      </div>
+    </div>
+    <p class="rules-btn" id="button">
+        RULES
+    </p>
+
+    <div class="rules-section displaynone">
+      <p class="pinsidesec">RULES</p>
+      <img src="./images/image-rules.svg" alt="">
+    </div>
+  </div>
+  <script src="javascript.js"></script>
+</body>
+<script>
+  window.sessionStorage.setItem("indexscore",document.getElementById("matchscore").innerHTML);
+  if(window.sessionStorage.getItem("countn")!==null){
+    document.getElementById("matchscore").innerHTML=window.sessionStorage.getItem("countn");
+  }
+</script>
+</html>

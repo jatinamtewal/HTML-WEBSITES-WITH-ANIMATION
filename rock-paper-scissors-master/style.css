@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background: rgb(48,59,117);
+    background: radial-gradient(circle, rgb(43, 52, 97) 47%, rgba(9,30,75,1) 100%);
+    padding: 30px 0px;
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    height: 100vh;
+    /* background: rgb(19, 25, 52); */
+}
+.darkheader{
+    background: radial-gradient(circle,rgba(9,30,75,1)  47%, rgb(19, 25, 52) 100%);
+    z-index: 10;
+    user-select: none;
+}
+ul{
+    list-style-type: none;
+    color: #fff;
+    font-size: 32px;
+    line-height: 24px;
+    width: 100px;
+    text-transform: uppercase;
+    margin: 26px 20px;
+    user-select: none;
+}
+ul li{
+    margin: 0;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    
+    font-weight: 700;
+    /* flex-basis: 50%; */
+    border: 3px solid hsl(217, 16%, 45%);
+    border-radius: 20px;
+    margin: 0px 20%;
+}
+.col-1{
+    flex:1;  
+}
+.score{
+    background-color: #fff;
+    width: 100px;
+    height: 100px;
+    line-height: 45px;
+    color:hsl(229, 41%, 46%);
+    text-align: center;
+    margin: 12px;
+    border-radius: 5px;
+    float: right;
+}
+
+
+.score p{
+    font-size:46px;
+    color: hsl(217, 16%, 45%);
+}
+
+.bg-triangle-svg{
+    position: absolute;
+    top: 280px;
+    margin: auto 40%;
+}
+.field{
+    position: relative;
+    text-align: center;
+    top: 211px;
+    perspective: 1px;
+}
+.field img{
+    background: white;
+    padding: 19px;
+    border-radius: 3em;
+
+}
+.img-rock{
+    position: relative;
+    top: 73px;
+    left: 127px;
+    padding: 24px;
+    border: 13px solid ;
+}
+.img-rock-color{
+    border: 16px solid hsl(349, 70%, 56%);
+}
+
+.img-scissor{
+    position: relative;
+    top: -150px;
+    left: 150px;
+    border: 13px solid ;
+    /* border: 16px solid ; */
+    
+}
+
+.img-scissors-color{
+    border: 16px solid hsl(40, 84%, 53%);
+}
+
+.img-paper{
+    position: relative;
+    top: -150px;
+    left: -250px;
+    border: 13px solid ;
+}
+
+.img-paper-color{
+    border: 16px solid hsl(230, 89%, 65%);
+}
+.rules-btn{
+    background-color: transparent;
+    position: absolute;
+    padding: 10px 30px;
+    color: hsl(217, 16%, 45%);
+    bottom: 40px;
+    border: 2px solid hsl(217, 13%, 48%);
+    border-radius: 10px;
+    font-weight: 700;
+    right: 40px;
+    cursor: pointer;
+    user-select: none;
+}
+.rules-section{
+    background-color: white;
+    display: inline-block;
+    padding:55px;
+    border-radius: 8px;
+    position: absolute;
+    margin: -5% 37%;
+    display: none;
+    
+}
+/* .displaynone{
+    display:none;
+} */
+.pinsidesec{
+    color:hsl(230, 41%, 31%) ;
+    margin-bottom: 36px;
+    font-weight: 700;
+    font-size: large;
+}
+
+
+/* Game Field */
+.game-field{
+    display: flex;
+    flex-direction: row;
+    margin: 64px 4%;
+    color: #fff;
+    font-weight: 600;
+    font-size: 22px;
+    text-align: center;
+}
+.col2{
+    flex-basis: 50%;
+}
+
+.userimgclass{
+    background-color: white;
+    padding: 80px;
+    border-radius: 5em;
+    margin-top: 2em;
+}
+
+.botimgclass{
+    /* background-color: hsl(230, 41%, 31%); */
+    background-color: hsl(230, 50%, 21%);
+    width: 165px;
+    height: 165px;
+    padding: 110px;
+    position: relative;
+    left: 200px;
+    margin-top: 50px;
+    /* border: 16px solid hsl(230, 50%, 21%); */
+    border-radius: 45%;
+}
+
+.botimgc{
+    width: 240px;
+    height: 248px;
+    background-color: white;
+    padding: 80px;
+    border-radius: 5em;
+    position: relative;
+    /* border: 16px solid red; */
+    top: -111px;
+    left: -125px;
+    /* box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px, rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px, rgb(255, 85, 85) 0px 0px 0px 15px; */
+    /* border: 16px solid red; */
+}
+
+.boxshadow{
+    box-shadow:
+        0 0 0 50px hsla(0, 0%, 90%, 0.100),
+        0 0 0 110px hsla(0, 0%, 80%, 0.080),
+        0 0 0 180px hsla(0, 0%, 90%, 0.030);
+}
+
+.playagain{
+    width: 200px;
+    margin: auto;
+}
+
+#playagainbtn{
+    padding: 10px 30px;
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+}
+
+.rulesmargin{
+    margin-top: -29%;
+}
